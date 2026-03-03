@@ -13,6 +13,7 @@ A contactless payment system using on-device facial recognition — secure, priv
 
 - [🛒 FacePay Merchant App](https://github.com/JienWeng/FacePayMerchant/)
 - [📱 FacePay Pitch Deck](https://github.com/JienWeng/FacePayMerchant/blob/main/Payhack2025-FacePay_pitchkey.pdf)
+- [Live Presentation]([https://studio.youtube.com/video/L8VhrB3HuJM](https://youtu.be/L8VhrB3HuJM))
 
 ---
 
